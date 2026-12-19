@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+*.pem
+*.zip
+*.log
+local-secrets/
+evidence-pack/
+scripts/
+.git/

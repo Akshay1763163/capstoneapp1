@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pem
+*.key
+.env
+.env.*
+local-secrets/
+*.zip
+*.log
+.git/
