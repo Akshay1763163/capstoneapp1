@@ -10,3 +10,7 @@ local-secrets/
 *.zip
 *.log
 .git/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars

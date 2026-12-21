@@ -1,0 +1,11 @@
+{
+    "AcceptRanges": "bytes",
+    "LastModified": "2026-12-21T10:52:36+00:00",
+    "ContentLength": 10,
+    "ETag": "\"63d359c6beb7a26b58abbd6448e9bef1\"",
+    "VersionId": "8ShOM4jMR6KdslzkMSPQlZOVP_Km9PVL",
+    "ContentType": "text/plain",
+    "ServerSideEncryption": "aws:kms",
+    "Metadata": {},
+    "SSEKMSKeyId": "arn:aws:kms:eu-west-1:457553344094:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+}
