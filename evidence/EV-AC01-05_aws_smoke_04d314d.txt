@@ -1,0 +1,16 @@
+PASS  health (200)
+PASS  version (200)
+PASS  version has git_sha
+PASS  create claim (201)
+PASS  policy masked in response
+PASS  future incident date (422)
+PASS  upload jpg (201)
+PASS  upload pdf (201)
+PASS  oversized file (413)
+PASS  disguised exe (415)
+PASS  download link (200)
+PASS  link has url
+PASS  reject without reason (422)
+----
+passed=13 failed=0
+ALL PASS

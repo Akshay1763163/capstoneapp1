@@ -22,5 +22,5 @@ variable "allow_cidr" {
 variable "image_tag" {
   description = "Git SHA tag of the image in ECR"
   type        = string
-  default     = "59a6c45"
+  default     = "04d314d"
 }
