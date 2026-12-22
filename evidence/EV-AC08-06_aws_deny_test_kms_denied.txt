@@ -1,0 +1,3 @@
+arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-deny-test-role/cap04-negative-test
+
+aws: [ERROR]: An error occurred (AccessDenied) when calling the GetObject operation: User: arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-deny-test-role/cap04-negative-test is not authorized to perform: kms:Decrypt on resource: arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158 because no identity-based policy allows the kms:Decrypt action. Go to https://eu-west-1.console.aws.amazon.com/iam/home?region=eu-west-1#/authorization-details/52lwctyszgo63cpp75p8niniw for complete details, or call the GetRequestAuthorizationDetails API with the following authorization id: 52lwctyszgo63cpp75p8niniw
