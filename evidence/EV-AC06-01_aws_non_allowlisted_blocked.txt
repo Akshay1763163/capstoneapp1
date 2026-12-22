@@ -1,0 +1,30 @@
+
+
+
+
+
+
+
+~ $ ALB=cap04-akshay-alb-1444510542.eu-west-1.elb.amazonaws.com
+~ $ echo "CloudShell public IP: $(curl -s https://checkip.amazonaws.com)"
+CloudShell public IP: 34.245.230.88
+~ $ 
+~ $ for PORT in 80 443 22 3389 8080; do
+>   if timeout 5 bash -c "</dev/tcp/$ALB/$PORT" 2>/dev/null; then
+>     echo "port $PORT: OPEN"
+>   else
+>     echo "port $PORT: closed/timeout"
+>   fi
+> done
+
+port 80: closed/timeout
+port 443: closed/timeout
+port 22: closed/timeout
+port 3389: closed/timeout
+port 8080: closed/timeout
+~ $ 
+~ $ curl -s -m 8 -o /dev/null -w 'HTTP via ALB: %{http_code}\n' http://$ALB/health || echo "HTTP via ALB: timeout (blocked)"
+HTTP via ALB: 000
+HTTP via ALB: timeout (blocked)
+~ $ 
+From allow-listed lab IP: HTTP 200

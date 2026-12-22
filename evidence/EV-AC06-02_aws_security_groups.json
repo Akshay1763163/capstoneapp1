@@ -1,0 +1,33 @@
+[
+    {
+        "Name": "cap04-akshay-task-sg",
+        "Ingress": [
+            {
+                "Port": 8080,
+                "CIDR": [],
+                "FromSG": [
+                    "sg-0e2a8321270f0dd4e"
+                ]
+            }
+        ]
+    },
+    {
+        "Name": "cap04-akshay-alb-sg",
+        "Ingress": [
+            {
+                "Port": 80,
+                "CIDR": [
+                    "95.154.195.32/32"
+                ],
+                "FromSG": []
+            },
+            {
+                "Port": 443,
+                "CIDR": [
+                    "95.154.195.32/32"
+                ],
+                "FromSG": []
+            }
+        ]
+    }
+]
