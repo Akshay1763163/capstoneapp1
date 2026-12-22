@@ -1,0 +1,388 @@
+[
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T16:01:54Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/ef7b72498e6d4aa8ad5558c6683fcd7d"
+      }
+    },
+    "eventTime": "2026-12-22T16:29:49Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "GenerateDataKey",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "keySpec": "AES_256",
+      "keyId": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158",
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00003/1-06befcbd.jpg"
+      }
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "0e861f04-4ac5-4857-96fd-4db76fa0b582",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T16:01:54Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/ef7b72498e6d4aa8ad5558c6683fcd7d"
+      }
+    },
+    "eventTime": "2026-12-22T16:20:43Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "GenerateDataKey",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "keySpec": "AES_256",
+      "keyId": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158",
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00002/2-ebc17f9e.pdf"
+      }
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "275fc501-19a9-49ec-a582-3c46ff266e58",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:88a2b0e1f04b456697ab25bf74a1ef29",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/88a2b0e1f04b456697ab25bf74a1ef29",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T12:35:30Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/88a2b0e1f04b456697ab25bf74a1ef29"
+      }
+    },
+    "eventTime": "2026-12-22T16:20:42Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "GenerateDataKey",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00002/1-5a742940.jpg"
+      },
+      "keySpec": "AES_256",
+      "keyId": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "e957957a-1be7-42ae-ad7d-c12bf4898d97",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T16:01:54Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/ef7b72498e6d4aa8ad5558c6683fcd7d"
+      }
+    },
+    "eventTime": "2026-12-22T16:19:24Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "GenerateDataKey",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "keySpec": "AES_256",
+      "keyId": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158",
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00002/1-bf470c0e.pdf"
+      }
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "dcb2e578-2006-4697-a3e1-eaa055001d60",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T16:01:54Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/ef7b72498e6d4aa8ad5558c6683fcd7d"
+      }
+    },
+    "eventTime": "2026-12-22T16:05:46Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "GenerateDataKey",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "keyId": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158",
+      "keySpec": "AES_256",
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00001/1-e981b369.pdf"
+      }
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "dfccaee5-d1a3-4e93-9f12-1255d6b2c2b4",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  },
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:88a2b0e1f04b456697ab25bf74a1ef29",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/88a2b0e1f04b456697ab25bf74a1ef29",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T12:35:30Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/88a2b0e1f04b456697ab25bf74a1ef29"
+      }
+    },
+    "eventTime": "2026-12-22T16:05:44Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "GenerateDataKey",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00001/2-45ffad38.jpg"
+      },
+      "keySpec": "AES_256",
+      "keyId": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "134b43b5-d7cc-4c5b-9a44-e3e5e0b192b2",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  }
+]
+[
+  {
+    "eventVersion": "1.11",
+    "userIdentity": {
+      "type": "AssumedRole",
+      "principalId": "AROAWVCCN6ZPCD4CGDPN4:ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "arn": "arn:aws:sts::XXXXXXXXXXXX:assumed-role/cap04-akshay-task-role/ef7b72498e6d4aa8ad5558c6683fcd7d",
+      "accountId": "XXXXXXXXXXXX",
+      "sessionContext": {
+        "sessionIssuer": {
+          "type": "Role",
+          "principalId": "AROAWVCCN6ZPCD4CGDPN4",
+          "arn": "arn:aws:iam::XXXXXXXXXXXX:role/cap04-akshay-task-role",
+          "accountId": "XXXXXXXXXXXX",
+          "userName": "cap04-akshay-task-role"
+        },
+        "attributes": {
+          "creationDate": "2026-12-22T16:01:54Z",
+          "mfaAuthenticated": "false"
+        }
+      },
+      "invokedBy": "fas.s3.amazonaws.com",
+      "inScopeOf": {
+        "issuerType": "AWS::ECS::Task",
+        "credentialsIssuedTo": "arn:aws:ecs:eu-west-1:XXXXXXXXXXXX:task/cap04-akshay-cluster/ef7b72498e6d4aa8ad5558c6683fcd7d"
+      }
+    },
+    "eventTime": "2026-12-22T16:30:27Z",
+    "eventSource": "kms.amazonaws.com",
+    "eventName": "Decrypt",
+    "awsRegion": "eu-west-1",
+    "sourceIPAddress": "fas.s3.amazonaws.com",
+    "userAgent": "fas.s3.amazonaws.com",
+    "requestParameters": {
+      "encryptionContext": {
+        "aws:s3:arn": "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/CLM-00003/1-06befcbd.jpg"
+      },
+      "encryptionAlgorithm": "SYMMETRIC_DEFAULT"
+    },
+    "responseElements": null,
+    "additionalEventData": {},
+    "eventID": "6161d2d3-0b1b-4b0d-a51a-bf177c16fa6b",
+    "readOnly": true,
+    "resources": [
+      {
+        "accountId": "XXXXXXXXXXXX",
+        "type": "AWS::KMS::Key",
+        "ARN": "arn:aws:kms:eu-west-1:XXXXXXXXXXXX:key/cc6d9d85-5bac-432b-9062-bb0c77539158"
+      }
+    ],
+    "eventType": "AwsApiCall",
+    "managementEvent": true,
+    "recipientAccountId": "XXXXXXXXXXXX",
+    "eventCategory": "Management"
+  }
+]

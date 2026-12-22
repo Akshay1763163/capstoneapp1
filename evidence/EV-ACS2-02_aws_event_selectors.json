@@ -1,0 +1,18 @@
+{
+    "TrailARN": "arn:aws:cloudtrail:eu-west-1:XXXXXXXXXXXX:trail/cap04-akshay-trail",
+    "EventSelectors": [
+        {
+            "ReadWriteType": "All",
+            "IncludeManagementEvents": true,
+            "DataResources": [
+                {
+                    "Type": "AWS::S3::Object",
+                    "Values": [
+                        "arn:aws:s3:::cap04-akshay-evidence-XXXXXXXXXXXX/evidence/"
+                    ]
+                }
+            ],
+            "ExcludeManagementEventSources": []
+        }
+    ]
+}

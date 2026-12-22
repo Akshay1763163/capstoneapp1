@@ -1,51 +1,51 @@
-[0m[1mdata.aws_availability_zones.available: Reading...[0m[0m
 [0m[1mdata.aws_iam_policy_document.ecs_assume: Reading...[0m[0m
 [0m[1mdata.aws_caller_identity.me: Reading...[0m[0m
+[0m[1mdata.aws_availability_zones.available: Reading...[0m[0m
 [0m[1maws_cloudwatch_log_group.app: Refreshing state... [id=/ecs/cap04-akshay][0m
 [0m[1maws_ecr_repository.app: Refreshing state... [id=cap04-akshay-app][0m
 [0m[1maws_ecs_cluster.main: Refreshing state... [id=arn:aws:ecs:eu-west-1:457553344094:cluster/cap04-akshay-cluster][0m
 [0m[1maws_vpc.main: Refreshing state... [id=vpc-05ec12e7ec0ec7926][0m
 [0m[1maws_eip.nat: Refreshing state... [id=eipalloc-04a1fa06c38320543][0m
 [0m[1mdata.aws_iam_policy_document.ecs_assume: Read complete after 0s [id=1077804475][0m
-[0m[1maws_iam_role.task: Refreshing state... [id=cap04-akshay-task-role][0m
 [0m[1maws_iam_role.exec: Refreshing state... [id=cap04-akshay-exec-role][0m
+[0m[1maws_iam_role.task: Refreshing state... [id=cap04-akshay-task-role][0m
 [0m[1mdata.aws_caller_identity.me: Read complete after 0s [id=457553344094][0m
 [0m[1maws_s3_bucket.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
-[0m[1mdata.aws_availability_zones.available: Read complete after 1s [id=eu-west-1][0m
 [0m[1mdata.aws_ecr_image.app: Reading...[0m[0m
-[0m[1mdata.aws_ecr_image.app: Read complete after 0s [id=sha256:d7f6002109d6dfda9f41ff964db4c486d42fc999dae95e6be69d1284fbac843e][0m
-[0m[1maws_s3_bucket_public_access_block.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
-[0m[1maws_s3_bucket_versioning.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
-[0m[1mdata.aws_iam_policy_document.evidence_bucket: Reading...[0m[0m
-[0m[1mdata.aws_iam_policy_document.evidence_bucket: Read complete after 0s [id=3802862175][0m
-[0m[1maws_s3_bucket_policy.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
+[0m[1mdata.aws_ecr_image.app: Read complete after 0s [id=sha256:e51f50fde3d85671197b50611ce1f66eace6086d2bb47a8cc57f5ebc6d9b7ec7][0m
+[0m[1mdata.aws_availability_zones.available: Read complete after 0s [id=eu-west-1][0m
 [0m[1maws_iam_role_policy_attachment.exec: Refreshing state... [id=cap04-akshay-exec-role-20261221104910499600000001][0m
+[0m[1mdata.aws_iam_policy_document.kms: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.kms: Read complete after 0s [id=2222223481][0m
+[0m[1maws_kms_key.evidence: Refreshing state... [id=cc6d9d85-5bac-432b-9062-bb0c77539158][0m
+[0m[1maws_kms_alias.evidence: Refreshing state... [id=alias/cap04-akshay-evidence][0m
 [0m[1maws_internet_gateway.igw: Refreshing state... [id=igw-006a7b03ccb999a08][0m
-[0m[1maws_subnet.private[0]: Refreshing state... [id=subnet-0459abbce99d21a77][0m
 [0m[1maws_subnet.private[1]: Refreshing state... [id=subnet-056ce28ceaf0494e7][0m
+[0m[1maws_subnet.private[0]: Refreshing state... [id=subnet-0459abbce99d21a77][0m
 [0m[1maws_subnet.public[1]: Refreshing state... [id=subnet-033869fba7026dad1][0m
 [0m[1maws_subnet.public[0]: Refreshing state... [id=subnet-0752348b1bfd4f4a4][0m
 [0m[1maws_security_group.alb: Refreshing state... [id=sg-0e2a8321270f0dd4e][0m
 [0m[1maws_lb_target_group.app: Refreshing state... [id=arn:aws:elasticloadbalancing:eu-west-1:457553344094:targetgroup/cap04-akshay-tg/138baab484949531][0m
-[0m[1mdata.aws_iam_policy_document.kms: Reading...[0m[0m
-[0m[1mdata.aws_iam_policy_document.kms: Read complete after 0s [id=2222223481][0m
-[0m[1maws_kms_key.evidence: Refreshing state... [id=cc6d9d85-5bac-432b-9062-bb0c77539158][0m
+[0m[1maws_s3_bucket_versioning.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
+[0m[1maws_s3_bucket_public_access_block.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
+[0m[1mdata.aws_iam_policy_document.task: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.task: Read complete after 0s [id=890398324][0m
+[0m[1mdata.aws_iam_policy_document.evidence_bucket: Reading...[0m[0m
+[0m[1mdata.aws_iam_policy_document.evidence_bucket: Read complete after 0s [id=3802862175][0m
+[0m[1maws_ecs_task_definition.app: Refreshing state... [id=cap04-akshay-app][0m
+[0m[1maws_s3_bucket_server_side_encryption_configuration.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
+[0m[1maws_iam_role_policy.task: Refreshing state... [id=cap04-akshay-task-role:cap04-akshay-task-policy][0m
+[0m[1maws_s3_bucket_policy.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
 [0m[1maws_route_table.public: Refreshing state... [id=rtb-09576d0910b31d3ce][0m
-[0m[1maws_security_group.task: Refreshing state... [id=sg-047a86f5af60c7f67][0m
-[0m[1maws_route_table_association.public[1]: Refreshing state... [id=rtbassoc-062bdeaf61f4a9786][0m
-[0m[1maws_route_table_association.public[0]: Refreshing state... [id=rtbassoc-02249917002391e88][0m
 [0m[1maws_nat_gateway.nat: Refreshing state... [id=nat-0c6e3c748155a7634][0m
+[0m[1maws_route_table_association.public[0]: Refreshing state... [id=rtbassoc-02249917002391e88][0m
+[0m[1maws_route_table_association.public[1]: Refreshing state... [id=rtbassoc-062bdeaf61f4a9786][0m
+[0m[1maws_security_group.task: Refreshing state... [id=sg-047a86f5af60c7f67][0m
 [0m[1maws_lb.app: Refreshing state... [id=arn:aws:elasticloadbalancing:eu-west-1:457553344094:loadbalancer/app/cap04-akshay-alb/dcfa290845cafe16][0m
 [0m[1maws_route_table.private: Refreshing state... [id=rtb-0b6d9f1bb3acfb649][0m
-[0m[1maws_route_table_association.private[0]: Refreshing state... [id=rtbassoc-053a022f7539c26fd][0m
 [0m[1maws_route_table_association.private[1]: Refreshing state... [id=rtbassoc-02ea104f9a45b643a][0m
+[0m[1maws_route_table_association.private[0]: Refreshing state... [id=rtbassoc-053a022f7539c26fd][0m
 [0m[1maws_lb_listener.http: Refreshing state... [id=arn:aws:elasticloadbalancing:eu-west-1:457553344094:listener/app/cap04-akshay-alb/dcfa290845cafe16/a2d35d58b847c8d9][0m
-[0m[1maws_kms_alias.evidence: Refreshing state... [id=alias/cap04-akshay-evidence][0m
-[0m[1maws_s3_bucket_server_side_encryption_configuration.evidence: Refreshing state... [id=cap04-akshay-evidence-457553344094][0m
-[0m[1mdata.aws_iam_policy_document.task: Reading...[0m[0m
-[0m[1maws_ecs_task_definition.app: Refreshing state... [id=cap04-akshay-app][0m
-[0m[1mdata.aws_iam_policy_document.task: Read complete after 0s [id=890398324][0m
-[0m[1maws_iam_role_policy.task: Refreshing state... [id=cap04-akshay-task-role:cap04-akshay-task-policy][0m
 [0m[1maws_ecs_service.app: Refreshing state... [id=arn:aws:ecs:eu-west-1:457553344094:service/cap04-akshay-cluster/cap04-akshay-svc][0m
 
 [0m[1m[32mNo changes.[0m[1m Your infrastructure matches the configuration.[0m
