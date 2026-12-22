@@ -44,14 +44,14 @@ resource "aws_ecs_task_definition" "app" {
       ]
 
       environment = [
-        { name = "EVIDENCE_BUCKET",  value = aws_s3_bucket.evidence.bucket },
-        { name = "KMS_KEY_ID",       value = aws_kms_key.evidence.arn },
+        { name = "EVIDENCE_BUCKET", value = aws_s3_bucket.evidence.bucket },
+        { name = "KMS_KEY_ID", value = aws_kms_key.evidence.arn },
         { name = "LINK_TTL_SECONDS", value = "300" },
-        { name = "CLOUD",            value = "aws" },
-        { name = "REGION",           value = var.region },
-        { name = "GIT_SHA",          value = var.image_tag },
-        { name = "IMAGE_DIGEST",     value = data.aws_ecr_image.app.image_digest },
-        { name = "SERVICE_NAME",     value = "${var.prefix}-app" }
+        { name = "CLOUD", value = "aws" },
+        { name = "REGION", value = var.region },
+        { name = "GIT_SHA", value = var.image_tag },
+        { name = "IMAGE_DIGEST", value = data.aws_ecr_image.app.image_digest },
+        { name = "SERVICE_NAME", value = "${var.prefix}-app" }
       ]
 
       logConfiguration = {
