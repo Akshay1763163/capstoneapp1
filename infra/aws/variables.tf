@@ -24,3 +24,8 @@ variable "image_tag" {
   type        = string
   default     = "04d314d"
 }
+
+variable "alert_email" {
+  description = "Email address for CloudWatch alerts"
+  type        = string
+}
